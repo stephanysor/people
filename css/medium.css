@@ -1,0 +1,14 @@
+@media only screen and (min-width: 35rem) {
+    #cards figure {
+        width: 180px;
+    }
+
+    nav button {
+        padding: 12px 22px;
+        font-size: 1rem;
+        border-radius: 8px;
+    }
+
+
+    
+} /* end media query*/

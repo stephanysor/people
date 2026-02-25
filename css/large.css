@@ -1,0 +1,21 @@
+@media only screen and (min-width: 60rem) {
+
+    nav button {
+        padding: 16px 30px;
+        font-size: 1.2rem;
+        border-radius: 10px;
+    }
+    nav {
+        gap: 20px;
+        padding: 30px;
+    }
+    header {
+        
+        font-size: 2rem;
+    }
+    #cards figure {
+        width: 220px;
+    }
+
+
+} /* end media query*/
